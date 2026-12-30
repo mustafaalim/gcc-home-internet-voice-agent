@@ -18,9 +18,9 @@ I ran all three back to back on 13 December and it held together.
 
 ## What's behind it
 
-ElevenLabs runs the conversations. There are two agents: Maryam, who takes the inbound calls, and a separate one for the recovery call. I kept the second away from the line tests on purpose. By call 3 the customer doesn't want to start troubleshooting again.
+ElevenLabs runs the conversations. There are two agents: Maryam, who takes the inbound calls, and a separate one for the recovery call. The second one is there to follow up, not to troubleshoot. By call 3 the customer doesn't want to start all over again.
 
-HubSpot holds the customers and their case history. Maryam looks people up, reads old notes and writes new ones. It's a test account.
+HubSpot holds the customers and their case history. Maryam looks people up, reads what happened before and records what happened this time. It's a test account.
 
 Cloudflare plays the part of the network, since I don't have a telecom network to plug into. A small Worker answers two requests:
 
